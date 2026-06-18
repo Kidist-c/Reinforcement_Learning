@@ -58,7 +58,7 @@ class QLearningAgent:
         self.q_table[state, action] += self.alpha * (
             target - self.q_table[state, action] # TD error: the differnce between target and current Q-value
         )
-      # called ones per episode to decay the exploration rate after each episode 
+      # called ones per episode to decay the exploration rate after each episode , How exploration decrease over time 
     def decay_epsilon(self):
         self.epsilon = max(
             self.epsilon_min,
